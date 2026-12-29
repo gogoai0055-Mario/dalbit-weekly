@@ -37,7 +37,7 @@ button:disabled{opacity:.6}
 (() => {
   const KEY = 'k' + location.pathname, SALT = '+bwByEsXq7G5hYAyioXWRA==', ITER = 600000;
   const $ = id => document.getElementById(id), un64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
-  const q = location.search.slice(1), n = ["0","20261227-1","20261227-2","20261227-3"].includes(q) ? q : '0';
+  const q = location.search.slice(1), n = ["0","1-0","1-2027","1","2-0","2-2027","2","20261227-1","20261227-2","20261227-3","3-0","3-2027","3"].includes(q) ? q : '0';
   const say = t => { $('msg').textContent = t; };
   const load = () => fetch(n + '.bin', { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error('net'); return r.arrayBuffer(); });
   const imp = raw => crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
